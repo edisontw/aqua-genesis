@@ -1,0 +1,1 @@
+{"name":"aqua-genesis","version":"1.0.0","private":true,"type":"module","dependencies":{"three":"0.180.0"},"scripts":{"test":"node scripts/build-english.mjs --check && node --test tests/*.test.mjs"}}
